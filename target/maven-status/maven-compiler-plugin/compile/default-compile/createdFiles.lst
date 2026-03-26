@@ -1,0 +1,10 @@
+com\biblioteca\model\Libro.class
+com\biblioteca\model\Usuario.class
+com\biblioteca\model\Autor.class
+com\biblioteca\DAO\LibroDAO.class
+com\biblioteca\model\Prestamo.class
+com\biblioteca\DAO\UsuarioDAO.class
+com\biblioteca\DAO\PrestamoDAO.class
+com\biblioteca\manager\MongoDBManager.class
+com\biblioteca\DAO\AutorDAO.class
+com\biblioteca\Main.class
